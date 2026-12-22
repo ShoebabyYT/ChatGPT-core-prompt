@@ -5,7 +5,7 @@ import sys
 from bot.bot import AssistantBot
 from bot.config import Config
 
-
+Print("hello")
 class JsonLogFormatter(logging.Formatter):
     def format(self, record: logging.LogRecord) -> str:
         payload = {
