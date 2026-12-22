@@ -1,6 +1,7 @@
 import logging
 import json
 import sys
+import Os
 
 from bot.bot import AssistantBot
 from bot.config import Config
