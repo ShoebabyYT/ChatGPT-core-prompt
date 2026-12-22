@@ -1,1 +1,4 @@
-# ChatGPT-core-prompt
+# ChatGPT-core-promptd
+d
+d
+d
