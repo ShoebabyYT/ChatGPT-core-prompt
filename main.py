@@ -3,6 +3,10 @@ import json
 import sys
 
 from bot.bot import AssistantBot
+x
+d
+d
+
 from bot.config import Config
 
 Print("hello")
